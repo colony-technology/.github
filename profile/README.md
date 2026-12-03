@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/colony-technology/.github/main/assets/mark-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/colony-technology/.github/main/assets/mark.svg">
+  <img alt="colony.technology" src="https://raw.githubusercontent.com/colony-technology/.github/main/assets/mark.svg" width="112">
+</picture>
+
 redefining when is possible.
 
 [colony.technology](https://colony.technology)
